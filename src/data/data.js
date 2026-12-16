@@ -13,6 +13,7 @@ export const SOCIAL_LINKS = [
     { href: "https://github.com/AllanRV09", name: "GitHub" },
     { href: `mailto:${CONTACT_EMAIL}`, name: "Email" },
     { href: "https://www.instagram.com/allanrodv_", name: "Instagram" },
+    { href: "/Allan-Rodriguez-CV.pdf", name: "Resume" },
 ]
 
 export const SERVICES_DATA = {
