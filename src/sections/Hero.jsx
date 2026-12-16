@@ -148,7 +148,7 @@ function ScrollHint({
             variants={fadeVariants}
             custom={delay}
             aria-hidden="true"
-            className={`pointer-events-none flex select-none flex-col items-center gap-1 text-text ${className}`}
+            className={`pointer-events-none flex select-none flex-col items-center gap-1 text-background/70 ${className}`}
         >
             <LuChevronsDown
                 aria-hidden="true"

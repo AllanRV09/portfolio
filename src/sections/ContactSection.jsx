@@ -88,7 +88,7 @@ export function ContactSection() {
                                 autoComplete="name"
                                 aria-invalid={errors.name ? "true" : undefined}
                                 aria-describedby={errors.name ? "contact-name-error" : undefined}
-                                className={`w-full sm:text-xl rounded-xl px-4 py-3 bg-surface/5 text-surface placeholder:text-text transition-colors border focus:outline-none focus:border-accent ${errors.name ? 'border-red-400' : 'border-surface/20'}`}
+                                className={`w-full sm:text-xl rounded-xl px-4 py-3 bg-surface/5 text-surface placeholder:text-surface/80 transition-colors border focus:outline-none focus:border-accent ${errors.name ? 'border-red-400' : 'border-surface/20'}`}
                             />
                             {errors.name && <p id="contact-name-error" role="alert" className="mt-4 text-red-400 text-xs">{errors.name}</p>}
                         </div>
@@ -99,7 +99,7 @@ export function ContactSection() {
                                 autoComplete="email"
                                 aria-invalid={errors.email ? "true" : undefined}
                                 aria-describedby={errors.email ? "contact-email-error" : undefined}
-                                className={`w-full sm:text-xl rounded-xl px-4 py-3 bg-surface/5 text-surface placeholder:text-text transition-colors border focus:outline-none focus:border-accent ${errors.email ? 'border-red-400' : 'border-surface/20'}`}
+                                className={`w-full sm:text-xl rounded-xl px-4 py-3 bg-surface/5 text-surface placeholder:text-surface/80 transition-colors border focus:outline-none focus:border-accent ${errors.email ? 'border-red-400' : 'border-surface/20'}`}
                             />
                             {errors.email && <p id="contact-email-error" role="alert" className="mt-4 text-red-400 text-xs">{errors.email}</p>}
                         </div>
@@ -109,7 +109,7 @@ export function ContactSection() {
                             <textarea id="contact-message" placeholder="Tell me about your business or project" name="message" value={formData.message} onChange={handleChange}
                                 aria-invalid={errors.message ? "true" : undefined}
                                 aria-describedby={errors.message ? "contact-message-error" : undefined}
-                                className={`w-full sm:text-xl min-h-30 border rounded-xl px-4 py-3 bg-surface/5 text-surface placeholder:text-text resize-none transition-colors focus:outline-none focus:border-accent ${errors.message ? 'border-red-400' : 'border-surface/20'}`}
+                                className={`w-full sm:text-xl min-h-30 border rounded-xl px-4 py-3 bg-surface/5 text-surface placeholder:text-surface/80 resize-none transition-colors focus:outline-none focus:border-accent ${errors.message ? 'border-red-400' : 'border-surface/20'}`}
                             />
                             {errors.message && <p id="contact-message-error" role="alert" className="text-red-400 text-xs">{errors.message}</p>}
                         </div>
