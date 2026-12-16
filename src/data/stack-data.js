@@ -7,7 +7,6 @@ import {
     SiJavascript,
     SiMongodb,
     SiMysql,
-    SiNextdotjs,
     SiNodedotjs,
     SiPostgresql,
     SiReact,
@@ -18,7 +17,6 @@ import { VscVscode } from "react-icons/vsc"
 const FRONTEND_TECHS = [
     { name: "JavaScript", icon: SiJavascript },
     { name: "React", icon: SiReact },
-    { name: "Next.js", icon: SiNextdotjs },
     { name: "Tailwind CSS", icon: SiTailwindcss },
     { name: "Framer Motion", icon: SiFramer },
     { name: "Blazor", icon: SiBlazor },
@@ -26,7 +24,7 @@ const FRONTEND_TECHS = [
 
 const BACKEND_TECHS = [
     { name: "Node.js", icon: SiNodedotjs },
-    { name: ".NET Core", icon: SiDotnet },
+    { name: ".NET", icon: SiDotnet },
 ]
 
 const DATABASE_TECHS = [

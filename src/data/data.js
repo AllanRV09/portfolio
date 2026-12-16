@@ -42,7 +42,7 @@ export const SERVICES_DATA = {
 export const ABOUT_DATA = {
     index: "03", label: "About", title: "Who I am",
     paragraphs: [
-        "I'm a full-stack developer who builds fast, scalable web applications with technologies like Next.js, TailwindCSS, .NET, and SQL. I enjoy working across the entire stack — from designing databases and APIs to crafting smooth, polished user interfaces.",
+        "I'm a full-stack developer who builds fast, scalable web applications with technologies like React, TailwindCSS, .NET, and SQL. I enjoy working across the entire stack — from designing databases and APIs to crafting smooth, polished user interfaces.",
         "I like creating products that don't just work, but feel intuitive and well thought out. Performance, clean architecture, and attention to detail matter a lot to me, especially the small things users don't consciously notice but definitely feel.",
         "Most of the time, I'm building systems, refining UI interactions, or obsessing over spacing, animations, and responsiveness more than I probably should. But that's part of the fun."
     ]
