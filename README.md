@@ -1,16 +1,80 @@
-# React + Vite
+# Allan Rodríguez — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio of Allan Rodríguez, a full-stack developer based in Costa Rica.
 
-Currently, two official plugins are available:
+**Live site:** [allanrodriguez.vercel.app](https://allanrodriguez.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Portfolio home page](public/og-image.png)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive layout, with dedicated mobile and desktop versions of the Services and Stack sections
+- Scroll-driven animations with Framer Motion and smooth scrolling with Lenis
+- Contact form backed by a serverless function, with server-side validation and a honeypot field against spam
+- Accessible mobile menu with focus management and keyboard support
+- Responsive WebP images and self-hosted fonts
 
-## Expanding the ESLint configuration
+## Tech stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Area | Tools |
+| --- | --- |
+| Frontend | React 19, Tailwind CSS 4, Framer Motion, Lenis |
+| Contact form | Vercel Functions, Resend |
+| Tooling | Vite, ESLint |
+| Hosting | Vercel |
+
+## Getting started
+
+Requires Node.js 22.13 or later.
+
+```bash
+git clone https://github.com/AllanRV09/portfolio.git
+cd portfolio
+npm install
+npm run dev
+```
+
+### Contact form
+
+`npm run dev` only runs the frontend. To test the form locally:
+
+1. Copy `.env.example` to `.env` and add your [Resend](https://resend.com) API key:
+
+   ```env
+   RESEND_API_KEY=your_api_key
+   ```
+
+2. Set your own recipient address in `api/contact.js`.
+3. Run the project with the [Vercel CLI](https://vercel.com/docs/cli):
+
+   ```bash
+   npx vercel dev
+   ```
+
+## Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create the production build |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Run ESLint |
+
+## Project structure
+
+```text
+api/            Serverless contact endpoint
+public/         Fonts, resume and social preview image
+src/
+├── assets/     Project images
+├── components/ Reusable UI components
+├── context/    Smooth scrolling provider
+├── data/       Site content
+├── hooks/      Custom React hooks
+└── sections/   Page sections
+```
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/allanrodriguezv)
+- [Email](mailto:allanrod0908@gmail.com)
