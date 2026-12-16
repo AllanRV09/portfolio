@@ -1,5 +1,5 @@
 export function ExperienceItem({ experience }) {
-    const { role, type, company, year } = experience;
+    const { role, type, company, year, highlights = [] } = experience;
 
     return (
         <li className="border-b border-surface/12 py-5 first:pt-3">
@@ -15,6 +15,14 @@ export function ExperienceItem({ experience }) {
                     <p className="mt-1 text-xs leading-relaxed text-text md:text-sm">
                         {type}
                     </p>
+
+                    {highlights.length > 0 && (
+                        <ul className="mt-4 list-disc space-y-2 pl-4 text-sm leading-relaxed text-text">
+                            {highlights.map((item) => (
+                                <li key={item}>{item}</li>
+                            ))}
+                        </ul>
+                    )}
                 </div>
 
                 <time
