@@ -6,8 +6,8 @@ import portfolioProjectImage640 from "../assets/images/projects/allan-rodriguez-
 export const PROJECTS = [
     {
         title: "Self-Managed E-Learning Platform",
-        description: "Full-stack e-learning platform for RACSA built with Blazor, .NET Core 9, SQL Server and Tailwind CSS, including authentication, course management, reporting and audit modules.",
-        technologies: [".NET Core", "Blazor", "SQL Server", "Tailwind"],
+        description: "Full-stack e-learning platform for RACSA built with Blazor, .NET 9, SQL Server and Tailwind CSS, including authentication, course management, reporting and audit modules.",
+        technologies: [".NET", "Blazor", "SQL Server", "Tailwind"],
         image: racsaProjectImage,
         imageSrcSet: `${racsaProjectImage640} 640w, ${racsaProjectImage} 1024w`,
         link: null
@@ -18,7 +18,7 @@ export const PROJECTS = [
         technologies: ["React", "Vite", "Tailwind", "Motion"],
         image: portfolioProjectImage,
         imageSrcSet: `${portfolioProjectImage640} 640w, ${portfolioProjectImage} 1024w`,
-        link: null
+        link: "https://github.com/AllanRV09/portfolio"
     },
 ]
 

@@ -14,9 +14,11 @@ export function ProjectItem({ project, index }) {
             <CardElement
                 {...(project.link
                     ? {
-                          href: project.link,
-                          "aria-label": `View ${project.title}`,
-                      }
+                        href: project.link,
+                        target: "_blank",
+                        rel: "noreferrer",
+                        "aria-label": `View ${project.title}`,
+                    }
                     : {})}
                 className="relative flex h-full flex-col overflow-hidden rounded-2xl border border-surface/10 bg-[#151515]"
             >
